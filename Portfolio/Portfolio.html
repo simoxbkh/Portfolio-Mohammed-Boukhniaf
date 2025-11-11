@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio – Mohammed Boukhniaf</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    /* === Allgemeine Einstellungen === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8f9fa;
+      color: #212529;
+      line-height: 1.6;
+    }
+
+    /* === Navbar === */
+    .navbar {
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    /* === Header === */
+    header {
+      text-align: center;
+      margin-top: 60px;
+      margin-bottom: 60px;
+    }
+
+    header p {
+      font-size: 2.5rem;
+      font-weight: 500;
+    }
+
+    header span {
+      color: #6f42c1;
+      font-size: 4rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      transition: color 0.3s, transform 0.3s;
+    }
+
+    header span:hover {
+      color: #d63384;
+      transform: scale(1.05);
+    }
+
+    /* === Hauptteil === */
+    main p {
+      margin: 0 auto;
+      max-width: 800px;
+      text-align: center;
+      margin-top: 40px;
+      margin-bottom: 70px;
+      color: #555;
+      font-size: 1.1rem;
+    }
+
+    /* === Tabelle === */
+    table {
+      border-collapse: separate;
+      border-spacing: 10px;
+      margin: 0 auto;
+      border: 2px solid #dee2e6;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    td, th {
+      border: 1px solid #dee2e6;
+      padding: 12px;
+      text-align: center;
+      border-radius: 6px;
+    }
+
+    tr:first-child td {
+      font-weight: 600;
+      background-color: rgba(110, 32, 170, 0.604);
+    }
+
+    td:hover {
+      background-color: rgba(128, 0, 128, 0.226);
+      transition: background 0.3s;
+    }
+
+    /* === Footer === */
+    footer {
+      text-align: center;
+      background-color: #e9ecef;
+      padding: 20px;
+      margin-top: 60px;
+      font-size: 0.9rem;
+      color: #555;
+      border-top: 1px solid #dee2e6;
+    }
+
+    /* === Responsive === */
+    @media (max-width: 768px) {
+      header p {
+        font-size: 1.8rem;
+      }
+
+      header span {
+        font-size: 2.2rem;
+      }
+
+      table {
+        font-size: 0.85rem;
+        border-spacing: 5px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="#">Portfolio | Mohammed Boukhniaf </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html" target="_blank" rel="noopener noreferrer">Über Mich</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="impressum.html" target="_blank" rel="noopener noreferrer">Impressum</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="https://github.com/simoxbkh/Test-Portfolio.git" target="_blank" rel="noopener noreferrer">Github</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header>
+    <p><span>Willkommen</span> auf <span>meiner</span> Seite</p>
+  </header>
+
+  <!-- Haupttext -->
+  <main>
+    <article>
+      <p>
+        Willkommen auf meiner ersten Webseite. <br>
+        Diese Seite dient als Portfolio und verbindet meine weiteren Seiten mit dieser <br>
+        An meiner Navbar sind meine weiteren Seiten angehängt <i>(oben rechts sind die Themen)</i> <br>
+        Zudem habe ich meinen Stundenplan zur Veranschaulischung unten erstellt
+      </p>
+    </article>
+
+    <!-- Tabelle -->
+    <section>
+      <table>
+        <tr>
+          <td></td>
+          <td>Montag</td>
+          <td>Dienstag</td>
+          <td>Mittwoch</td>
+          <td>Donnerstag</td>
+          <td>Freitag</td>
+          <td>Samstag</td>
+          <td>Sonntag</td>
+        </tr>
+
+        <tr>
+          <td>7:45–8:30</td>
+          <td>Praktikum</td>
+          <td>Praktikum</td>
+          <td>Praktikum</td>
+          <td>/</td>
+          <td>IT (DawP)</td>
+          <td>/</td>
+          <td>/</td>
+        </tr>
+
+        <tr>
+          <td>8:30–9:15</td>
+          <td>Praktikum</td>
+          <td>Praktikum</td>
+          <td>Praktikum</td>
+          <td>/</td>
+          <td>IT (DawP)</td>
+          <td>/</td>
+          <td>/</td>
+        </tr>
+
+        <tr>
+          <td>9:35–10:20</td>
+          <td>Praktikum</td>
+          <td>Praktikum</td>
+          <td>Praktikum</td>
+          <td>IT (SebH)</td>
+          <td>Englisch (KopW)</td>
+          <td>/</td>
+          <td>/</td>
+        </tr>
+
+        <tr>
+          <td>10:20–11:05</td>
+          <td>Praktikum</td>
+          <td>Praktikum</td>
+          <td>Praktikum</td>
+          <td>IT (SebH)</td>
+          <td>Englisch (KopW)</td>
+          <td>/</td>
+          <td>/</td>
+        </tr>
+
+        <tr>
+          <td>11:25–12:10</td>
+          <td>Praktikum</td>
+          <td>Praktikum</td>
+          <td>Praktikum</td>
+          <td>IT (DawP)</td>
+          <td>Deutsch (SanM)</td>
+          <td>/</td>
+          <td>/</td>
+        </tr>
+
+        <tr>
+          <td>12:10–12:55</td>
+          <td>Praktikum</td>
+          <td>Praktikum</td>
+          <td>Praktikum</td>
+          <td>IT (DawP)</td>
+          <td>Deutsch (SanM)</td>
+          <td>/</td>
+          <td>/</td>
+        </tr>
+
+        <tr>
+          <td>13:35–14:20</td>
+          <td>Praktikum</td>
+          <td>Praktikum</td>
+          <td>Praktikum</td>
+          <td>Mathe (RexA)</td>
+          <td>/</td>
+          <td>/</td>
+          <td>/</td>
+        </tr>
+
+        <tr>
+          <td>14:20–15:05</td>
+          <td>Praktikum</td>
+          <td>Praktikum</td>
+          <td>Praktikum</td>
+          <td>Mathe (RexA)</td>
+          <td>/</td>
+          <td>/</td>
+          <td>/</td>
+        </tr>
+      </table>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Mohammed Boukhniaf – Entwickler</p>
+  </footer>
+
+  <!-- Bootstrap Script -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
